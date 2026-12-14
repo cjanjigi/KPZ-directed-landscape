@@ -11,13 +11,13 @@ components (so `Fx.«P.Q»` is `Fx/P.Q`, distinct from `Fx/P/Q`). The `.olean` i
 
 /-- Object files of the import closure of `roots` without their IR (`.ir.sig`, `.ir`), as `ImportArtifacts` for
 `importModules`/`importModulesCore`. The default loader maps five files per module (`.olean`, `.olean.server`,
-`.olean.private`, `.ir.sig`, `.ir`); a closure of about 14,500 modules (as in the ss-lean campaign; this campaign's is Mathlib
-and FPPVariance, about 9,500 object files in the pinned dependencies, so it stays below the limit, but the IR-less import is kept) can exceed the host's `vm.max_map_count` (65530) and the import dies with "failed to read
+`.olean.private`, `.ir.sig`, `.ir`); a closure of about 14,500 modules (this library's is Mathlib alone, below the limit, but the IR-less
+import is kept) can exceed the host's `vm.max_map_count` (65530) and the import dies with "failed to read
 file". Nothing here is executed, so the IR is not needed: at most three files per module.
 The closure is walked over the source headers (`LEAN_SRC_PATH`, set by `lake env`), so no object file is mapped
 twice. This only decides which files are loaded: the loader still follows the imports recorded in the object
 files, and a module missing here (no source found) is loaded by the default loader, with its IR. The toolchain's
-own modules (`Init`, `Std`, `Lean`, `Lake`) keep the default loader. (ss-lean campaign PIPELINE-FINDINGS 11.) -/
+own modules (`Init`, `Std`, `Lean`, `Lake`) keep the default loader. -/
 def closureArts (roots : Array Name) : IO (NameMap ImportArtifacts) := do
   let sp ← getSrcSearchPath
   let mut arts : NameMap ImportArtifacts := {}
