@@ -1,0 +1,3 @@
+module
+@[simp, tactic_helper] def f := 1
+attribute [simp] f

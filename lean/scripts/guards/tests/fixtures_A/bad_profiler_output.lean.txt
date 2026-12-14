@@ -1,0 +1,3 @@
+module
+set_option trace.profiler.output "/x" in
+example : True := trivial

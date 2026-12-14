@@ -1,0 +1,3 @@
+module
+
+example : True := by_elab pure ()

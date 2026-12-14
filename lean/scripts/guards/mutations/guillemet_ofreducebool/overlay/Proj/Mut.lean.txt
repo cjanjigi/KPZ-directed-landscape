@@ -1,0 +1,4 @@
+module
+public section
+theorem mut_r : (1 : Nat) = 1 := Lean.«ofReduceBool» _ _ rfl
+end

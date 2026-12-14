@@ -1,0 +1,4 @@
+module
+public section
+register_option mut.opt : Bool := { defValue := false }
+end

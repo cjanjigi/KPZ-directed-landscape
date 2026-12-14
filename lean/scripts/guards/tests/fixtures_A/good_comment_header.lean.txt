@@ -1,0 +1,5 @@
+-- header
+/- block -/
+module
+
+def x := 1

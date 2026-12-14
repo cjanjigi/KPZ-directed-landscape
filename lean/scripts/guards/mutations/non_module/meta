@@ -1,0 +1,2 @@
+EXPECT=check_lean_modules
+KIND=static

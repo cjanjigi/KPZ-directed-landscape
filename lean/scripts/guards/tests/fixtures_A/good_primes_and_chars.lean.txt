@@ -1,0 +1,9 @@
+module
+theorem t (h' : True) (x'' : Nat) (ι' : Type) (Σₗ' : Nat) : True := h'
+def c₁ : Char := 'a'
+def c₂ : Char := '\n'
+def c₃ : Char := '\x41'
+def c₄ : Char := '\''
+def c₅ : Char := '"'
+def c₆ : Char := '\u{3B1}'
+def s := ['a', 'b']

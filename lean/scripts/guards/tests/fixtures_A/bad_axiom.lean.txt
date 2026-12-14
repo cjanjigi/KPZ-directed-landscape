@@ -1,0 +1,3 @@
+module
+
+axiom foo : False

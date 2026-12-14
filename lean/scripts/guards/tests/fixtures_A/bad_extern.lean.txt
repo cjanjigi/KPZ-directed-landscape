@@ -1,0 +1,3 @@
+module
+
+@[extern "c"] def x := 1

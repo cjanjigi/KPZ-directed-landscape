@@ -1,0 +1,4 @@
+module
+def «c/-» := 1
+theorem t : (1:Nat) = 2 := sorry
+def «d-/» := 2

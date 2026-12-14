@@ -1,0 +1,4 @@
+module
+
+set_option maxHeartbeats 400000 in
+theorem t : True := trivial

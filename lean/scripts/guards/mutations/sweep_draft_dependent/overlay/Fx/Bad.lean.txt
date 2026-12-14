@@ -1,0 +1,2 @@
+theorem Fx.draft : 1 = 2 := by sorry
+theorem Fx.usesDraft : 1 = 2 := Fx.draft

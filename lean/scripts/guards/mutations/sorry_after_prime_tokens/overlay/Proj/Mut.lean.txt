@@ -1,0 +1,9 @@
+module
+
+public section
+
+theorem mut_img (f : Nat → Nat) (S : Set Nat) : f '' S = f '' S := sorry
+
+theorem mut_tsum (a : Nat → Nat) : ∑' n, a n = ∏' n, a n := by sorry
+
+end

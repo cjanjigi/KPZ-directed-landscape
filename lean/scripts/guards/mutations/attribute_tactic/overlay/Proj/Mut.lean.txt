@@ -1,0 +1,5 @@
+module
+import Lean
+open Lean Elab Tactic in
+def myTac : Tactic := fun _ => pure ()
+attribute [tactic Lean.Parser.Tactic.skip] myTac

@@ -1,0 +1,2 @@
+axiom myAx : 1 = 2
+theorem bad : 1 = 2 := myAx

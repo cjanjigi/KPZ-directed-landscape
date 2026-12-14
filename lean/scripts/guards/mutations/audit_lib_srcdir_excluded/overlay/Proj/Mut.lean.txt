@@ -1,0 +1,7 @@
+module
+
+public import MutEvil
+
+public section
+
+theorem mut_use : (1 : Nat) = 2 := mut_evil_sorry

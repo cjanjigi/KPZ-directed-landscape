@@ -1,0 +1,3 @@
+
+lean_lib MutEvil where
+  srcDir := "source"

@@ -1,0 +1,2 @@
+module
+@[positivity _] def f := 1

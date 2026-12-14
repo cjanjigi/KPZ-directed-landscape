@@ -1,0 +1,4 @@
+module
+public section
+dsimproc mutDs (Nat.succ _) := fun _ => return .continue
+end

@@ -1,0 +1,142 @@
+import Lean
+import Lean.Util.SCC
+open Lean
+
+/-! Inspect private as well as exported constants of each restored module.
+Stdin is a NUL-delimited sequence of (module path, draft export or empty) pairs.
+Draft permission is local to the specified module and the export's reachable auxiliaries. -/
+
+def specName (s : String) : Name :=
+  (s.splitOn "/").foldl Name.mkStr Name.anonymous
+
+def dependencies (env : Environment) (c : Name) : List Name := Id.run do
+  let some info := env.find? c | panic! s!"missing constant {c}"
+  let deps := info.type.getUsedConstants
+  let deps := if let some v := info.value? (allowOpaque := true) then deps ++ v.getUsedConstants else deps
+  let deps := if let .inductInfo v := info then deps ++ v.ctors.toArray else deps
+  return deps.toList
+
+def standard : List Name := [`propext, `Classical.choice, `Quot.sound]
+
+/-- Treat inductive/constructor cycles as a unit when propagating axiom dependencies. -/
+def collectExtras (env : Environment) (roots : List Name) : Std.HashMap Name (Array Name) := Id.run do
+  let mut extra : Std.HashMap Name (Array Name) := {}
+  for group in SCC.scc roots (dependencies env) do
+    let mut axioms : Std.HashSet Name := {}
+    for c in group do
+      if let some (.axiomInfo _) := env.find? c then
+        unless standard.contains c do axioms := axioms.insert c
+      for d in dependencies env c do
+        for a in extra[d]?.getD #[] do axioms := axioms.insert a
+    unless axioms.isEmpty do
+      let sorted := axioms.toArray.qsort Name.lt
+      for c in group do extra := extra.insert c sorted
+  return extra
+
+/-- Auxiliaries of `e`: same module, prefix `e`, reachable from `e` through such constants. -/
+partial def anchorAux (env : Environment) (e : Name) : Array Name := Id.run do
+  let some idx := env.getModuleIdxFor? e | return #[]
+  let cands : Std.HashSet Name := (env.header.moduleData[idx.toNat]!.constNames.filter
+    (fun c => c != e && e.isPrefixOf c)).foldl (fun s c => s.insert c) {}
+  let mut seen : Std.HashSet Name := {}
+  let mut todo : Array Name := #[e]
+  while !todo.isEmpty do
+    let c := todo.back!
+    todo := todo.pop
+    let some ci := env.find? c | continue
+    let mut es : Array Expr := #[ci.type]
+    if let some v := ci.value? (allowOpaque := true) then es := es.push v
+    for x in es do
+      for d in x.getUsedConstants do
+        if cands.contains d && !seen.contains d then
+          seen := seen.insert d
+          todo := todo.push d
+  return seen.toArray
+
+def parseSpecs : List String → List (String × String)
+  | m :: draft :: rest => (m, draft) :: parseSpecs rest
+  | _ => []
+
+/-- Object files of the import closure of `roots` without their IR (`.ir.sig`, `.ir`), as `ImportArtifacts` for
+`importModules`/`importModulesCore`. The default loader maps five files per module (`.olean`, `.olean.server`,
+`.olean.private`, `.ir.sig`, `.ir`); a closure of about 14,500 modules (as in the ss-lean campaign; this campaign's is Mathlib
+and FPPVariance, about 9,500 object files in the pinned dependencies, so it stays below the limit, but the IR-less import is kept) can exceed the host's `vm.max_map_count` (65530) and the import dies with "failed to read
+file". Nothing here is executed, so the IR is not needed: at most three files per module.
+The closure is walked over the source headers (`LEAN_SRC_PATH`, set by `lake env`), so no object file is mapped
+twice. This only decides which files are loaded: the loader still follows the imports recorded in the object
+files, and a module missing here (no source found) is loaded by the default loader, with its IR. The toolchain's
+own modules (`Init`, `Std`, `Lean`, `Lake`) keep the default loader. (ss-lean campaign PIPELINE-FINDINGS 11.) -/
+def closureArts (roots : Array Name) : IO (NameMap ImportArtifacts) := do
+  let sp ← getSrcSearchPath
+  let mut arts : NameMap ImportArtifacts := {}
+  let mut todo := roots.toList
+  while !todo.isEmpty do
+    let m := todo.head!
+    todo := todo.tail!
+    if arts.contains m || [`Init, `Std, `Lean, `Lake].contains m.getRoot then continue
+    let mFile ← findOLean m
+    let pFile := OLeanLevel.private.adjustFileName mFile
+    let parts := if ← pFile.pathExists then #[mFile, OLeanLevel.server.adjustFileName mFile, pFile] else #[mFile]
+    arts := arts.insert m (.ofArrays #[parts, #[]])
+    if let some src ← sp.findModuleWithExt "lean" m then
+      let header ← parseImports' (← IO.FS.readFile src) src.toString
+      todo := header.imports.toList.map (·.module) ++ todo
+  return arts
+
+unsafe def main (args : List String) : IO UInt32 := do
+  initSearchPath (← findSysroot)
+  let [libDir] := args | throw <| IO.userError "expected the restored library directory"
+  let fields := (← (← IO.getStdin).readToEnd).splitOn "\x00"
+  let specs := parseSpecs fields
+  unless specs.length > 0 && fields.length == 2 * specs.length + 1 do
+    throw <| IO.userError "invalid module list"
+  let names := specs.toArray.map (fun (m, _) => specName m)
+  for (s, _) in specs do
+    let m := specName s
+    let expected : System.FilePath := libDir / (s ++ ".olean")
+    unless (← findOLean m) == expected do
+      throw <| IO.userError s!"unexpected object path for {m}"
+    let mod ← readModuleData expected
+    let isModule := mod.1.isModule
+    mod.2.free
+    if isModule then
+      for level in [OLeanLevel.server, OLeanLevel.private] do
+        unless (← (level.adjustFileName expected).pathExists) do
+          throw <| IO.userError s!"missing server/private object file for {m}"
+  let env ← importModules (names.map fun n => { module := n }) {} (loadExts := false)
+    (arts := ← closureArts names)
+  let env := env.setExporting false
+  let mut roots := #[]
+  for m in names do
+    let some idx := env.getModuleIdx? m
+      | throw <| IO.userError s!"module {m} not in environment"
+    roots := roots ++ env.header.moduleData[idx.toNat]!.constNames
+  let extras := collectExtras env roots.toList
+  let mut n := 0
+  for (spec, draft) in specs do
+    let m := specName spec
+    let some idx := env.getModuleIdx? m
+      | throw <| IO.userError s!"module {m} not in environment"
+    let data := env.header.moduleData[idx.toNat]!
+    let mut allowed : Std.HashSet Name := {}
+    if !draft.isEmpty then
+      let some e := data.constNames.find? (·.toString == draft)
+        | throw <| IO.userError s!"draft export {draft} missing from {m}"
+      allowed := allowed.insert e
+      for c in anchorAux env e do
+        let shape := match c with
+          | .str p tail => p == e && (tail.startsWith "_" ||
+              (tail.startsWith "proof_" && (tail.drop 6).toString.toNat?.isSome))
+          | _ => false
+        if shape then allowed := allowed.insert c
+    for c in data.constNames do
+      n := n + 1
+      if let some (.axiomInfo _) := env.find? c then
+        IO.println s!"AXIOMDECL {c}"
+      let extra := extras[c]?.getD #[]
+      if extra == #[`sorryAx] && allowed.contains c then
+        IO.println s!"axiom_sweep: allowed DRAFT_SORRY anchor constant {c}"
+      else if !extra.isEmpty then
+        IO.println s!"BAD {c} : {" ".intercalate (extra.toList.map toString)}"
+  IO.println s!"SWEPT {n}"
+  return 0

@@ -1,0 +1,2 @@
+module
+theorem t (f : Nat → Nat) (S : Set Nat) : f '' S = f '' S := sorry

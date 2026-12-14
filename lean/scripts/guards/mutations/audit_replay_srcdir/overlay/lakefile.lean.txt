@@ -1,0 +1,7 @@
+import Lake
+open Lake DSL
+package fx
+lean_lib Fx where
+  globs := #[.andSubmodules `Fx]
+lean_lib Ev where
+  srcDir := "src"

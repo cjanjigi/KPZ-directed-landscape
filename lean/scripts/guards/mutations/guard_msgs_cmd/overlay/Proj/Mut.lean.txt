@@ -1,0 +1,3 @@
+module
+#guard_msgs in
+#guard 1 = 1

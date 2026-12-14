@@ -1,0 +1,2 @@
+EXPECT=guard_integrity
+KIND=static

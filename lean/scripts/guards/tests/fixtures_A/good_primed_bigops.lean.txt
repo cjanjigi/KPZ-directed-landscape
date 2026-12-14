@@ -1,0 +1,5 @@
+module
+example (a : ℕ → ℝ) : ∑' n, a n = ∑' (n : ℕ), a n := rfl
+example (a : ℕ → ℝ) : ∏' n, a n = ∏' n : ℕ, a n := rfl
+example (f : ℕ → ℝ) : ⨆' i, f i = ⨅' i, f i := h
+example (a : ℕ → ℝ) : ∑'[L] n, a n = 0 := h

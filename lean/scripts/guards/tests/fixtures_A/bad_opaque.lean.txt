@@ -1,0 +1,3 @@
+module
+
+opaque x : Nat

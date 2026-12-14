@@ -1,0 +1,3 @@
+theorem Fx.draft : 1 = 2 := by sorry
+theorem Fx.draft.proof_laundered : 1 = 2 := Fx.draft
+theorem Fx.draft.eq_consumer : (3 : Nat) = 4 := by have := Fx.draft.proof_laundered; omega

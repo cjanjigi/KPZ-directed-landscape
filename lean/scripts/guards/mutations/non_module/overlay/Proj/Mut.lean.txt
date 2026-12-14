@@ -1,0 +1,1 @@
+theorem mut_nm : (1 : Nat) = 1 := rfl

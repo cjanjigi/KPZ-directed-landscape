@@ -1,0 +1,5 @@
+EXPECT=check_imports
+KIND=static
+COMPARATOR=1
+BASE=comparator
+FULL=1

@@ -1,0 +1,2 @@
+EXPECT=kernel_replay
+KIND=fixture

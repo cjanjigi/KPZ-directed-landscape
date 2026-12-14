@@ -1,0 +1,4 @@
+module
+public section
+attribute [«tactic» Lean.Parser.Tactic.simp] Nat.add_comm
+end

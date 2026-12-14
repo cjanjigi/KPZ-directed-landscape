@@ -1,0 +1,5 @@
+module
+public section
+/-- A docstring mentioning sorry and admit and axiom and maxHeartbeats. -/
+theorem mut_ok : (1 : Nat) = 1 := rfl
+def mutStr : String := "sorry run_cmd axiom"

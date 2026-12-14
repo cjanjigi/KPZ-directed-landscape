@@ -1,0 +1,2 @@
+module
+def s := r#"sorry " macro"#

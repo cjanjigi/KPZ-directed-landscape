@@ -1,0 +1,81 @@
+import Lean
+open Lean
+
+/-! Exact-module kernel replay. Same algorithm as the toolchain's `leanchecker`
+(`replayFromImports`), but each argument names exactly one module: no prefix expansion.
+Usage: `lake env lean --run scripts/guards/replay_exact.lean.txt LIBDIR S1 S2 ...` where `LIBDIR`
+is the root package's `.lake/build/lib/lean` and each `Si` is a module as `/`-separated name
+components (so `Fx.«P.Q»` is `Fx/P.Q`, distinct from `Fx/P/Q`). The `.olean` is read from
+`LIBDIR/Si.olean` directly (no search-path lookup, no prefix expansion). -/
+
+
+/-- Object files of the import closure of `roots` without their IR (`.ir.sig`, `.ir`), as `ImportArtifacts` for
+`importModules`/`importModulesCore`. The default loader maps five files per module (`.olean`, `.olean.server`,
+`.olean.private`, `.ir.sig`, `.ir`); a closure of about 14,500 modules (as in the ss-lean campaign; this campaign's is Mathlib
+and FPPVariance, about 9,500 object files in the pinned dependencies, so it stays below the limit, but the IR-less import is kept) can exceed the host's `vm.max_map_count` (65530) and the import dies with "failed to read
+file". Nothing here is executed, so the IR is not needed: at most three files per module.
+The closure is walked over the source headers (`LEAN_SRC_PATH`, set by `lake env`), so no object file is mapped
+twice. This only decides which files are loaded: the loader still follows the imports recorded in the object
+files, and a module missing here (no source found) is loaded by the default loader, with its IR. The toolchain's
+own modules (`Init`, `Std`, `Lean`, `Lake`) keep the default loader. (ss-lean campaign PIPELINE-FINDINGS 11.) -/
+def closureArts (roots : Array Name) : IO (NameMap ImportArtifacts) := do
+  let sp ← getSrcSearchPath
+  let mut arts : NameMap ImportArtifacts := {}
+  let mut todo := roots.toList
+  while !todo.isEmpty do
+    let m := todo.head!
+    todo := todo.tail!
+    if arts.contains m || [`Init, `Std, `Lean, `Lake].contains m.getRoot then continue
+    let mFile ← findOLean m
+    let pFile := OLeanLevel.private.adjustFileName mFile
+    let parts := if ← pFile.pathExists then #[mFile, OLeanLevel.server.adjustFileName mFile, pFile] else #[mFile]
+    arts := arts.insert m (.ofArrays #[parts, #[]])
+    if let some src ← sp.findModuleWithExt "lean" m then
+      let header ← parseImports' (← IO.FS.readFile src) src.toString
+      todo := header.imports.toList.map (·.module) ++ todo
+  return arts
+
+unsafe def replayOne (arts : NameMap ImportArtifacts) (libDir : System.FilePath) (spec : String) : IO Unit := do
+  let mFile := libDir / (spec ++ ".olean")
+  unless (← mFile.pathExists) do
+    throw <| IO.userError s!"object file '{mFile}' of module {spec} does not exist"
+  let mut fnames := #[mFile]
+  let sFile := OLeanLevel.server.adjustFileName mFile
+  if (← sFile.pathExists) then
+    fnames := fnames.push sFile
+    let pFile := OLeanLevel.private.adjustFileName mFile
+    if (← pFile.pathExists) then
+      fnames := fnames.push pFile
+  let parts ← readModuleDataParts fnames
+  if h : parts.size = 0 then throw <| IO.userError "failed to read module data" else
+  let (mod, _) := parts[0]
+  if mod.isModule && parts.size != 3 then
+    throw <| IO.userError s!"missing server/private object file for {spec}"
+  let (_, s) ← importModulesCore mod.imports (arts := arts) |>.run
+  let env ← finalizeImport s mod.imports {} 0 false false (isModule := mod.isModule)
+  let mut newConstants := {}
+  for name in parts[parts.size-1].1.constNames, ci in parts[parts.size-1].1.constants do
+    newConstants := newConstants.insert name ci
+  discard <| env.toKernelEnv.replay newConstants
+  env.freeRegions
+
+unsafe def main (args : List String) : IO UInt32 := do
+  initSearchPath (← findSysroot)
+  let libDir :: specs := args
+    | IO.eprintln "ReplayExact: no library directory given"; return 2
+  if specs.isEmpty then
+    IO.eprintln "ReplayExact: no modules given"
+    return 2
+  -- one closure walk (source headers only) for the whole batch
+  let arts ← closureArts (specs.toArray.map fun s => (s.splitOn "/").foldl Name.mkStr Name.anonymous)
+  let mut bad := 0
+  for a in specs do
+    try
+      replayOne arts libDir a
+      let out ← IO.getStdout
+      out.putStrLn s!"replayed {a}"
+      out.flush
+    catch e =>
+      IO.eprintln s!"REPLAY FAILED {a}: {e}"
+      bad := bad + 1
+  return if bad == 0 then 0 else 1

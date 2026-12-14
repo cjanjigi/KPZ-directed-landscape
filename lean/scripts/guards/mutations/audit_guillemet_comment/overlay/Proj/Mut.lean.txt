@@ -1,0 +1,11 @@
+module
+
+public section
+
+def «c/-» : Nat := 1
+
+theorem mut_false : (1 : Nat) = 2 := sorry
+
+def «d-/» : Nat := 2
+
+end

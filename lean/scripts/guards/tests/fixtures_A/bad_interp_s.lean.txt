@@ -1,0 +1,2 @@
+module
+def x : String := s!"{(sorry : Nat)}"

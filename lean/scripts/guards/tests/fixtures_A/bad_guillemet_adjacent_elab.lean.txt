@@ -1,0 +1,2 @@
+module
+«x»elab "f" : term => pure ()

@@ -1,0 +1,5 @@
+EXPECT=lint_forbidden
+KIND=static
+COMPARATOR=extra_lib
+BASE=comparator
+FULL=1

@@ -1,0 +1,2 @@
+module
+attribute [simproc] f

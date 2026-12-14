@@ -1,0 +1,3 @@
+module
+
+open Lean Meta Elab Term in elab "fake" : term => return .const ``True []

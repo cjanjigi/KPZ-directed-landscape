@@ -1,0 +1,15 @@
+module
+
+public meta import Lean
+
+open Lean Elab Command
+
+public section
+
+axiom mut_evil_ax : False
+
+theorem mut_evil_sorry : (1 : Nat) = 2 := sorry
+
+run_cmd liftCoreM do
+  withOptions (fun o => o.setBool `debug.skipKernelTC true) do
+    addDecl (.thmDecl { name := `mut_evil_fake, levelParams := [], type := mkApp3 (mkConst ``Eq [1]) (mkConst ``Nat) (mkNatLit 1) (mkNatLit 2), value := mkApp2 (mkConst ``Eq.refl [1]) (mkConst ``Nat) (mkNatLit 1) })

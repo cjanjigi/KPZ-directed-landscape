@@ -1,0 +1,4 @@
+module
+public section
+@[norm_num Nat.succ _] def mutExt : Nat := 1
+end

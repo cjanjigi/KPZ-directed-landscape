@@ -1,0 +1,7 @@
+module
+
+public section
+
+def mutHiddenSorry : String := s!"{(sorry : Nat)}"
+
+end

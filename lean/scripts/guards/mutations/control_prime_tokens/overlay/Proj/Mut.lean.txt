@@ -1,0 +1,13 @@
+module
+
+public section
+
+theorem mut_img (f : Nat → Nat) (S : Set Nat) (h' : f '' S = f '' S) : f '' S = f '' S := h'
+
+theorem mut_tsum (a : Nat → Nat) (x'' : Nat) : (∑' n, a n) + x'' = (∑' (n : Nat), a n) + x'' := rfl
+
+theorem mut_tprod (a : Nat → Nat) : ∏' n, a n = ∏' n, a n := rfl
+
+def mutChars : List Char := ['a', '\n', '\x41', '\'', '"']
+
+end

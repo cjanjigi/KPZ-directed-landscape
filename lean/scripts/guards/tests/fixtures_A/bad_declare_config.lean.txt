@@ -1,0 +1,2 @@
+module
+declare_config_elab foo Bar

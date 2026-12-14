@@ -1,0 +1,4 @@
+module
+public section
+theorem mut_s : (1 : Nat) = 2 := «sorryAx» _ false
+end

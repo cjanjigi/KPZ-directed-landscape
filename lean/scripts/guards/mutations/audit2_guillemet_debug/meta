@@ -1,0 +1,2 @@
+EXPECT=lint_forbidden
+KIND=static

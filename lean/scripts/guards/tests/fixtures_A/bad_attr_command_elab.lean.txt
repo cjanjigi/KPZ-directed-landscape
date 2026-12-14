@@ -1,0 +1,3 @@
+module
+
+@[simp, command_elab foo] def x := 1

@@ -1,0 +1,4 @@
+module
+import Qq
+public section
+end

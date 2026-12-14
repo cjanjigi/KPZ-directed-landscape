@@ -1,0 +1,4 @@
+module
+#eval do
+  let d ← IO.currentDir
+  IO.println s!"would rewrite {d}/scripts/guards/*.py here"

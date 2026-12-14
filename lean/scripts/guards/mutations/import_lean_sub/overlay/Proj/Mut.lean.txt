@@ -1,0 +1,4 @@
+module
+public import Lean.Elab.Command
+public section
+end

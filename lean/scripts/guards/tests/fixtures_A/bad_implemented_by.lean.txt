@@ -1,0 +1,3 @@
+module
+
+@[implemented_by foo] def x := 1

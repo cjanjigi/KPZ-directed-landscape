@@ -1,0 +1,5 @@
+module
+-- sorry
+/- nested /- sorry -/ macro -/
+/-- doc: axiom syntax -/
+def x := 1

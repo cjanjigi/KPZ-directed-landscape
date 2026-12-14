@@ -1,0 +1,3 @@
+module
+
+@[macro foo] def x := 1

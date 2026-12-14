@@ -1,0 +1,7 @@
+module
+def sorryFree := 1
+def elaborate := 2
+def my_syntax := 3
+@[macro_inline, simp] def f := 1
+theorem foo_axiom : True := trivial
+#print axioms foo_axiom

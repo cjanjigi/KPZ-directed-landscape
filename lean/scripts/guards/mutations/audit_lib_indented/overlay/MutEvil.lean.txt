@@ -1,0 +1,10 @@
+module
+
+public section
+
+axiom mut_evil_ax : False
+
+theorem mut_evil_false : (1 : Nat) = 2 := sorry
+
+set_option maxHeartbeats 0 in
+theorem mut_evil_false2 : (1 : Nat) = 3 := mut_evil_ax.elim

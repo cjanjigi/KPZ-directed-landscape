@@ -1,0 +1,3 @@
+module
+
+attribute [local term_elab foo] bar

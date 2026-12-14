@@ -1,0 +1,4 @@
+module
+
+set_option synthInstance.maxHeartbeats 0
+theorem t : True := trivial

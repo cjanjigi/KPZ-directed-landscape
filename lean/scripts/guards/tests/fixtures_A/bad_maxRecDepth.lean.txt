@@ -1,0 +1,4 @@
+module
+
+set_option maxRecDepth 5000 in
+theorem t : True := trivial

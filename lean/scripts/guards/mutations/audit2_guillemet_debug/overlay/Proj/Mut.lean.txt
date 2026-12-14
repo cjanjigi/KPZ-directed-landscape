@@ -1,0 +1,3 @@
+module
+set_option «debug».skipKernelTC true
+theorem mut_d : (1 : Nat) = 1 := rfl

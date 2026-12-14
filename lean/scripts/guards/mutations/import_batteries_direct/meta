@@ -1,0 +1,2 @@
+EXPECT=check_imports
+KIND=static

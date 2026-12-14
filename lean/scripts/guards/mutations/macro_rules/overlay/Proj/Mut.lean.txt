@@ -1,0 +1,3 @@
+module
+public section
+macro "fake_tac" : tactic => `(tactic| sorry)

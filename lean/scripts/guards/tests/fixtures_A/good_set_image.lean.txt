@@ -1,0 +1,3 @@
+module
+theorem t (f : Nat → Nat) (S : Set Nat) : f '' S = Set.image f S := rfl
+theorem u (f : Nat → Nat) (S : Set Nat) : f ⁻¹' (f '' S) ⊇ S := fun x hx => ⟨x, hx, rfl⟩

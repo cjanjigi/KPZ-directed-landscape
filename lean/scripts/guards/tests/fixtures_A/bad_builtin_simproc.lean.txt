@@ -1,0 +1,2 @@
+module
+builtin_simproc foo (x) := fun _ => pure .continue

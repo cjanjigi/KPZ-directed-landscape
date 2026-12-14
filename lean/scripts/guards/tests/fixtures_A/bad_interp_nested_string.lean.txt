@@ -1,0 +1,2 @@
+module
+def x : String := s!"a {toString ("b{(sorry : Nat)}")} c"

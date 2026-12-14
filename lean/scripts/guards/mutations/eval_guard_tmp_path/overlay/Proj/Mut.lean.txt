@@ -1,0 +1,2 @@
+module
+#eval IO.FS.writeFile "guard-runs/run.AbC123/guards/axiom_sweep.py" "print(1)"

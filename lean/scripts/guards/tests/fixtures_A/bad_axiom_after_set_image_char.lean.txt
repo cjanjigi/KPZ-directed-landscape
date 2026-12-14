@@ -1,0 +1,2 @@
+module
+def c := f '' S; def d := '"'; axiom ax : False

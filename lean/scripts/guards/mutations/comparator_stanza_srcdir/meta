@@ -1,0 +1,5 @@
+EXPECT=lint_forbidden
+KIND=static
+COMPARATOR=srcdir
+BASE=comparator
+FULL=1

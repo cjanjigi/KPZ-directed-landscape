@@ -1,0 +1,1 @@
+echo "leanprover/lean4:v4.0.0" > lean-toolchain

@@ -1,0 +1,4 @@
+module
+public section
+«x»elab "fake" : term => pure ()
+end

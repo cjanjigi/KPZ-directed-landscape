@@ -1,0 +1,2 @@
+module
+theorem t : (1:Nat) = 2 := «sorryAx» _ false

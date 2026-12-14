@@ -1,0 +1,2 @@
+module
+dsimproc foo (Nat.succ _) := fun _ => return .continue

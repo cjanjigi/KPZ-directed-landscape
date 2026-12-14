@@ -1,0 +1,2 @@
+EXPECT=check_pins
+KIND=static

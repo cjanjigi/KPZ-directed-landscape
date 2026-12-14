@@ -1,0 +1,4 @@
+module
+def «q"» := 1
+axiom a : False
+def «r"» := 2

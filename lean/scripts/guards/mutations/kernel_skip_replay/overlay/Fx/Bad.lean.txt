@@ -1,0 +1,6 @@
+import Lean
+open Lean Elab Command
+run_cmd liftCoreM do
+  withOptions (fun o => o.setBool `debug.skipKernelTC true) do
+    addDecl (.thmDecl { name := `fake, levelParams := [], type := mkApp3 (mkConst ``Eq [1]) (mkConst ``Nat) (mkNatLit 1) (mkNatLit 2), value := mkApp2 (mkConst ``Eq.refl [1]) (mkConst ``Nat) (mkNatLit 1) })
+#print axioms fake

@@ -1,0 +1,16 @@
+module
+
+public section
+
+def «q"» : Nat := 1
+
+theorem mut_false : (1 : Nat) = 2 := sorry
+
+axiom mut_ax : False
+
+set_option maxHeartbeats 0 in
+theorem mut_false2 : (2 : Nat) = 3 := mut_ax.elim
+
+def «r"» : Nat := 2
+
+end

@@ -1,0 +1,9 @@
+module
+public import Lean
+open Lean Meta
+public section
+simproc mutSp (Nat.succ _) := fun _ => do
+  IO.println "arbitrary IO at build time"
+  return .continue
+theorem mut_sp : Nat.succ 1 = 2 := by simp only [mutSp]
+end

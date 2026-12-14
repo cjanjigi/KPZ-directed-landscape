@@ -1,0 +1,43 @@
+import Lean
+open Lean
+
+/-! Batched `lean --deps`. Usage: `lean --run scripts/guards/deps_exact.lean.txt < LIST`, where LIST is
+the NUL-separated file names (stdin, not argv: no `*.lean` argument, so the machine compile gate treats
+this header-only run like `lean --deps`, which it never gates; and no ARG_MAX limit).
+Environment: the same `LEAN_PATH` the per-file `lean --deps` calls get.
+For each file it runs EXACTLY the code path of `lean --deps FILE` in `Lean/Shell.lean` of the pinned
+toolchain: the search path is initialised as the shell's `lean_init_search_path` does
+(`initSearchPath (← getBuildDir)`), the bytes are decoded as UTF-8 (the shell's lossy decoder agrees on
+valid UTF-8; invalid UTF-8 is an `ERR`), and `Lean.Elab.printImports` is inlined: `Elab.parseImports` (the real
+header parser, messages discarded exactly as `printImports` discards them) then `findOLean` per import.
+Output, per file index `k` (0-based position in LIST):
+  `DEP k <path>`   one line per printed olean path, in order (backslash/newline escaped)
+  `ERR k <msg>`    the exception `lean --deps` would die with (newlines escaped); no DEP lines are trusted
+  `DONE k`         the file was processed
+Then `ALLDONE <n>`. A missing DONE / ALLDONE is a failure for the caller. -/
+
+def oneLine (s : String) : String := (s.replace "\\" "\\\\").replace "\n" "\\n"
+
+def main (_args : List String) : IO UInt32 := do
+  initSearchPath (← getBuildDir)
+  let input ← (← IO.getStdin).readToEnd
+  let names := (input.splitOn "\x00").filter (· ≠ "")
+  let mut k := 0
+  for fileName in names do
+    try
+      -- the shell decodes lossily; for valid UTF-8 that is `String.fromUTF8?`. A non-UTF-8 file is
+      -- reported as an error (check_imports already fails such a file with `not-utf8`).
+      let some contents := String.fromUTF8? (← IO.FS.readBinFile fileName)
+        | throw <| IO.userError s!"{fileName}: not valid UTF-8"
+      let (deps, _, _) ← Elab.parseImports contents fileName
+      let mut lines : Array String := #[]
+      for dep in deps do
+        let fname ← findOLean dep.module
+        lines := lines.push s!"DEP {k} {oneLine fname.toString}"
+      for l in lines do IO.println l
+    catch e =>
+      IO.println s!"ERR {k} {oneLine e.toString}"
+    IO.println s!"DONE {k}"
+    k := k + 1
+  IO.println s!"ALLDONE {k}"
+  return 0

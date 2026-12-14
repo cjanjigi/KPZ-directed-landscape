@@ -1,0 +1,5 @@
+module
+
+public section
+
+theorem mut_type_error : (1 : Nat) = 2 := rfl

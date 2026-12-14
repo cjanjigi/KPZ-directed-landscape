@@ -1,0 +1,4 @@
+module
+/-- doc /- nested sorry -/ axiom -/
+def x := 1
+/-! mod doc sorry -/

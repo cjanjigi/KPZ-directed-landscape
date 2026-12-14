@@ -1,0 +1,3 @@
+module
+
+example : True := by run_tac pure ()

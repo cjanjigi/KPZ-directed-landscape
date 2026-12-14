@@ -1,0 +1,2 @@
+module
+attribute [«tactic» foo] bar

@@ -1,0 +1,2 @@
+module
+def s := s!"{ 1 + 2

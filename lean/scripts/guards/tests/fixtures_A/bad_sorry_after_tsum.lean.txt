@@ -1,0 +1,2 @@
+module
+theorem t (a : ℕ → ℝ) : ∑' n, a n = ∏' n, a n := by sorry

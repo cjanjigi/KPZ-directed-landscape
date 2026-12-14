@@ -1,0 +1,3 @@
+module
+
+macro "m" : term => `(1)

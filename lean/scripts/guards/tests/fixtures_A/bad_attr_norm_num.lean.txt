@@ -1,0 +1,2 @@
+module
+@[norm_num _] def f := 1

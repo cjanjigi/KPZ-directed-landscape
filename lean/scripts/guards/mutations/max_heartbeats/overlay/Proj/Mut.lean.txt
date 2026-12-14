@@ -1,0 +1,4 @@
+module
+public section
+set_option maxHeartbeats 1000000 in
+theorem mut_h : (1 : Nat) = 1 := rfl

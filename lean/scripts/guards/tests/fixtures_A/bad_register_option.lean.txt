@@ -1,0 +1,2 @@
+module
+register_option a.b : Bool := { defValue := false }
