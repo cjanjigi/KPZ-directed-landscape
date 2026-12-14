@@ -1,9 +1,2022 @@
 {
  "schema_version": 1,
- "manifest_state": "DRAFT",
+ "manifest_state": "AUTHOR_APPROVED",
  "seal_limits": {
   "max_body_lines": 3,
   "max_body_bytes": 240
  },
- "anchors": []
+ "anchors": [
+  {
+   "id": "def_landscape_fieldRow_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:136–154,176–179,221–229,668–672,736–742"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.fieldRow",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/FieldRow.lean",
+   "export": "KPZDirectedLandscape.fieldRow",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.fieldRow",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "f951de101597e45d847c7f9c31551c85cfe63b16101e3f77c9e71e892ea0cb56",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/Field.lean",
+     "sha256": "bc456cebd9a05badaa9173ed4d0e635e2e3f7b471ca8d69c6ed3db96c70195c9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/R4up.lean",
+     "sha256": "8ab3689512f0ad356519a2a035de90cc64f9137e4b5671245b57f2d481921864"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "3b59502d4ac151d7bc52e2ef7cf21f7db1903ef40d048dc05f354c67bb84b42b"
+  },
+  {
+   "id": "def_landscape_fieldColumn_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:136–154,176–179,221–229,668–672,736–742"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.fieldColumn",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/FieldColumn.lean",
+   "export": "KPZDirectedLandscape.fieldColumn",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.fieldColumn",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "dff581c3e915b7a0edd3ce3ac50989d5e2d4d6646f8950141d73f5f1f1d9f3b6",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/Field.lean",
+     "sha256": "bc456cebd9a05badaa9173ed4d0e635e2e3f7b471ca8d69c6ed3db96c70195c9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/R4up.lean",
+     "sha256": "8ab3689512f0ad356519a2a035de90cc64f9137e4b5671245b57f2d481921864"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "bb6e2a6a8d9f510dae2673e232044193ecef7f01cc3e824a16743a5dc1b16c17"
+  },
+  {
+   "id": "def_landscape_evolveWedge_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:136–154,176–179,221–229,668–672,736–742"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.evolveWedge",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/EvolveWedge.lean",
+   "export": "KPZDirectedLandscape.evolveWedge",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.evolveWedge",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "84bd7f20c1d669168a0a65f1b6ba12aeb871e52efba7b8eb8470fe709815d467",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/Field.lean",
+     "sha256": "bc456cebd9a05badaa9173ed4d0e635e2e3f7b471ca8d69c6ed3db96c70195c9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FieldAt.lean",
+     "sha256": "fd0e1096db286edd050a700f4eea117053dd9981a1b91d8928911c07a32c1939"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FiniteWedge.lean",
+     "sha256": "e5ee9737f6c0d71195a4b92a0b4f89cc0fc6282c7471236ed428aa07b0dc505f"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/R4up.lean",
+     "sha256": "8ab3689512f0ad356519a2a035de90cc64f9137e4b5671245b57f2d481921864"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "b55ff2123ec53d16db32bcd65ce878e8f194167ae052e3f3971c2d57b0764ec3"
+  },
+  {
+   "id": "def_landscape_evolveWedgeProfile_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:136–154,176–179,221–229,668–672,736–742"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.evolveWedgeProfile",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/EvolveWedgeProfile.lean",
+   "export": "KPZDirectedLandscape.evolveWedgeProfile",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.evolveWedgeProfile",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "fd1747e1a3e9fd30be74e52e16232386adfe38ea2cc751d0102598fbd2a2857f",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/EvolveWedge.lean",
+     "sha256": "b55ff2123ec53d16db32bcd65ce878e8f194167ae052e3f3971c2d57b0764ec3"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/Field.lean",
+     "sha256": "bc456cebd9a05badaa9173ed4d0e635e2e3f7b471ca8d69c6ed3db96c70195c9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FieldAt.lean",
+     "sha256": "fd0e1096db286edd050a700f4eea117053dd9981a1b91d8928911c07a32c1939"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FieldRow.lean",
+     "sha256": "3b59502d4ac151d7bc52e2ef7cf21f7db1903ef40d048dc05f354c67bb84b42b"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FiniteWedge.lean",
+     "sha256": "e5ee9737f6c0d71195a4b92a0b4f89cc0fc6282c7471236ed428aa07b0dc505f"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/R4up.lean",
+     "sha256": "8ab3689512f0ad356519a2a035de90cc64f9137e4b5671245b57f2d481921864"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "e82b710ede576f45d2ecab1cd3dffe3e042ac02d0d9e3ca252f49724a33a0115"
+  },
+  {
+   "id": "def_landscape_IsDLLaw_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:136–154,176–179,221–229,668–672,736–742"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.IsDLLaw",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/IsDLLaw.lean",
+   "export": "KPZDirectedLandscape.IsDLLaw",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.IsDLLaw",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "4460dcb520e27372405ed474e7134fad608f43240052f5dafe25715b707c87d9",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryIntegrand.lean",
+     "sha256": "bd0a80bb6908128a2d223820845e1ba4b7651c8f835c984cccbdda97ebd85de9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryKernel.lean",
+     "sha256": "a59bfc72932d7fd8d9fb9dc6e57416b7fba33d23111198d2ad95c5cc453993bb"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryRay.lean",
+     "sha256": "912c5f73c8c093c315c0e3dbf045349d2b5240b28f5180f24cfc8b3695eddec2"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryRayTangent.lean",
+     "sha256": "e8d823784ab7940d0dfb90ada140851752592ae45362f2a10253cb131c359110"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/EvolveWedge.lean",
+     "sha256": "b55ff2123ec53d16db32bcd65ce878e8f194167ae052e3f3971c2d57b0764ec3"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/Field.lean",
+     "sha256": "bc456cebd9a05badaa9173ed4d0e635e2e3f7b471ca8d69c6ed3db96c70195c9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FieldAt.lean",
+     "sha256": "fd0e1096db286edd050a700f4eea117053dd9981a1b91d8928911c07a32c1939"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FieldLaw.lean",
+     "sha256": "42d8441e4b227a1f714bc9eb0caf6a8675ee80e9ca81cac0a54b86b8959fc8a7"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FiniteWedge.lean",
+     "sha256": "e5ee9737f6c0d71195a4b92a0b4f89cc0fc6282c7471236ed428aa07b0dc505f"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FredholmMeasure.lean",
+     "sha256": "231ffe0bfdb69f12a57d4240afde1f353dd3014fd496e60a0fe182ce51411c4a"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FredholmMinor.lean",
+     "sha256": "6a74e0a3554e1e5b7f8f9937de3a09ff9b77d7f086ccaa024db6a35e23e34b75"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FredholmMinorMeasure.lean",
+     "sha256": "55eec2096b115268583eea82541075f54d4c1b0f6c7b5e6765d4ea1adf6f9ac7"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridBrownian.lean",
+     "sha256": "f527ab980f77e4c90977a3e629663ffd79414a2b571e44e425ae43a8bc7c2cd6"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridGaussian.lean",
+     "sha256": "18ce610ebd67069438ce33904e7a7cec4e8b1ed159969b0e34f39c5222ab7a80"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridIncrementVariance.lean",
+     "sha256": "7b80600ce313e1c106e0fe5cc07697eef77a4dcd83cf262ddcc040ed5b557dcd"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/HeatKernel.lean",
+     "sha256": "213fdd70647d095c84e46569b4d85a92e31244b74fd8815bdd1fe03253acf132"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/HittingAiryIntegrand.lean",
+     "sha256": "d0c33e672c399c323b6cb8dd546b8c715792963acbed54fd3fc0a199c2f0305a"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/HittingAiryKernel.lean",
+     "sha256": "448fdd5487405f963e777615c07c00dba56ca83b95be09d446a6e0d077f76249"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/IncrementIndependent.lean",
+     "sha256": "258ff5d89ccf0df2de14cb1e9360c7b0203da09e42bbe2ec251037086650fafc"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/MetricComposition.lean",
+     "sha256": "3039d90a8f7396f1b74dcd6e19f1dd533a9e88ab5b5d9a64ae581fb373ca61ca"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/MqrCdf.lean",
+     "sha256": "066d49a9db2d4c6a9b2aac28293e68d5d4fe4c2975c51a71652e5aa0920ff03c"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/MqrExtendedKernel.lean",
+     "sha256": "c7eeac01bc33ddaad467cda2cdc56ef8596617de512b19accb9364ba34fb05b6"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/MqrHeightIntegrand.lean",
+     "sha256": "fd259ebff61f80963240fb4d3d64e73760ebb5f6581922bddc3aef00e7f1dc9f"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/OrderedHeat.lean",
+     "sha256": "e43ad8ce620b6f31abe9a21e101541cca984dbaf48ec7633fe7a0a2552623dd9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/R4up.lean",
+     "sha256": "8ab3689512f0ad356519a2a035de90cc64f9137e4b5671245b57f2d481921864"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/SideDistance.lean",
+     "sha256": "2aadb8b7c0ced1a80ab0a3c7fe035cb5e8b1c390ff6ea3fcc188a6745a1d6fe5"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "bc68b95ce7aa4047d91bbdca64c02b0620e9b83f0938ddf13022a7336ba7b9cd"
+  },
+  {
+   "id": "def_landscape_R4up_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:126–129,176–185,221–229,741"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.R4up",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/R4up.lean",
+   "export": "KPZDirectedLandscape.R4up",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.R4up",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "bef93e2d57f569917e0bb87515f5ee9c48464094a8aed96a474fbf5277b72ba9",
+   "definition_closure": [],
+   "state": "SEALED",
+   "full_file_sha256": "8ab3689512f0ad356519a2a035de90cc64f9137e4b5671245b57f2d481921864"
+  },
+  {
+   "id": "def_landscape_Field_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:126–129,176–185,221–229,741"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.Field",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/Field.lean",
+   "export": "KPZDirectedLandscape.Field",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.Field",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "6963db676345fde0c2c78031a2e104977511c8bf563f49443f1ff5f305614d63",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/R4up.lean",
+     "sha256": "8ab3689512f0ad356519a2a035de90cc64f9137e4b5671245b57f2d481921864"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "bc456cebd9a05badaa9173ed4d0e635e2e3f7b471ca8d69c6ed3db96c70195c9"
+  },
+  {
+   "id": "def_landscape_FieldLaw_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:126–129,176–185,221–229,741"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.FieldLaw",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/FieldLaw.lean",
+   "export": "KPZDirectedLandscape.FieldLaw",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.FieldLaw",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "ce9d67ccb24d8cc65fc58cd06d5d34aa805ad5d8c9834cfaf39ebab65a81567d",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/Field.lean",
+     "sha256": "bc456cebd9a05badaa9173ed4d0e635e2e3f7b471ca8d69c6ed3db96c70195c9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/R4up.lean",
+     "sha256": "8ab3689512f0ad356519a2a035de90cc64f9137e4b5671245b57f2d481921864"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "42d8441e4b227a1f714bc9eb0caf6a8675ee80e9ca81cac0a54b86b8959fc8a7"
+  },
+  {
+   "id": "def_landscape_fieldAt_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:126–129,176–185,221–229,741"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.fieldAt",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/FieldAt.lean",
+   "export": "KPZDirectedLandscape.fieldAt",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.fieldAt",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "3a8216e087d6e7b015425c06b0edcb0ef2639d3eb397d74e6af97c13b5c0d27a",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/Field.lean",
+     "sha256": "bc456cebd9a05badaa9173ed4d0e635e2e3f7b471ca8d69c6ed3db96c70195c9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/R4up.lean",
+     "sha256": "8ab3689512f0ad356519a2a035de90cc64f9137e4b5671245b57f2d481921864"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "fd0e1096db286edd050a700f4eea117053dd9981a1b91d8928911c07a32c1939"
+  },
+  {
+   "id": "def_landscape_shiftField_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:126–129,176–185,221–229,741"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.shiftField",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/ShiftField.lean",
+   "export": "KPZDirectedLandscape.shiftField",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.shiftField",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "25d9576f8d1314eb63bb696d0dfaff44ba32bfe300f11876e0f87a4c2744354b",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/Field.lean",
+     "sha256": "bc456cebd9a05badaa9173ed4d0e635e2e3f7b471ca8d69c6ed3db96c70195c9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/R4up.lean",
+     "sha256": "8ab3689512f0ad356519a2a035de90cc64f9137e4b5671245b57f2d481921864"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "9f7700362fe2c8aab7b0cb96ab7910f4efc6ecd39c30c55e13701b40f41f14fa"
+  },
+  {
+   "id": "def_landscape_SlabPoints_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:126–129,176–185,221–229,741"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.SlabPoints",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/SlabPoints.lean",
+   "export": "KPZDirectedLandscape.SlabPoints",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.SlabPoints",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "df20b82ecbf41a18f80ccd8299e5cb5e62888c37fbfd3764bfd44ed41c98765d",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/R4up.lean",
+     "sha256": "8ab3689512f0ad356519a2a035de90cc64f9137e4b5671245b57f2d481921864"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "f66439ce33b4090b1d9e5abb937d887b4a336abbe3c44be83145ce2ed964d9fe"
+  },
+  {
+   "id": "def_landscape_restrictSlab_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:126–129,176–185,221–229,741"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.restrictSlab",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/RestrictSlab.lean",
+   "export": "KPZDirectedLandscape.restrictSlab",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.restrictSlab",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "2068aed5ca03e1c82457a3a9bb42fccb8e47f771bf99d7655fbc73a62c929be6",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/Field.lean",
+     "sha256": "bc456cebd9a05badaa9173ed4d0e635e2e3f7b471ca8d69c6ed3db96c70195c9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/R4up.lean",
+     "sha256": "8ab3689512f0ad356519a2a035de90cc64f9137e4b5671245b57f2d481921864"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/SlabPoints.lean",
+     "sha256": "f66439ce33b4090b1d9e5abb937d887b4a336abbe3c44be83145ce2ed964d9fe"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "5bc970eae0115c7caff4dbc4537ad37d6980c2d58d20360d97ecc10949238ec8"
+  },
+  {
+   "id": "def_landscape_slab_independent_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:126–129,176–185,221–229,741"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.slab_independent",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/SlabIndependent.lean",
+   "export": "KPZDirectedLandscape.slab_independent",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.slab_independent",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "b80ddea64e590ccad3153dc643b9ea2589fa21cb5bcc1e5ac465cd17e9d4e1a1",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/Field.lean",
+     "sha256": "bc456cebd9a05badaa9173ed4d0e635e2e3f7b471ca8d69c6ed3db96c70195c9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FieldLaw.lean",
+     "sha256": "42d8441e4b227a1f714bc9eb0caf6a8675ee80e9ca81cac0a54b86b8959fc8a7"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/R4up.lean",
+     "sha256": "8ab3689512f0ad356519a2a035de90cc64f9137e4b5671245b57f2d481921864"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/RestrictSlab.lean",
+     "sha256": "5bc970eae0115c7caff4dbc4537ad37d6980c2d58d20360d97ecc10949238ec8"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/SlabPoints.lean",
+     "sha256": "f66439ce33b4090b1d9e5abb937d887b4a336abbe3c44be83145ce2ed964d9fe"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "e9ddcc061168bc79fa9122827aae1b47131bb7343238db1e997c207f77580dd4"
+  },
+  {
+   "id": "def_landscape_increment_independent_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:126–129,176–185,221–229,741"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.increment_independent",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/IncrementIndependent.lean",
+   "export": "KPZDirectedLandscape.increment_independent",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.increment_independent",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "2eb837bc7b2c4c7806c4e987e1d9dbdb83d982508422dd4a3d48e41afd811dad",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/Field.lean",
+     "sha256": "bc456cebd9a05badaa9173ed4d0e635e2e3f7b471ca8d69c6ed3db96c70195c9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FieldLaw.lean",
+     "sha256": "42d8441e4b227a1f714bc9eb0caf6a8675ee80e9ca81cac0a54b86b8959fc8a7"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/R4up.lean",
+     "sha256": "8ab3689512f0ad356519a2a035de90cc64f9137e4b5671245b57f2d481921864"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "258ff5d89ccf0df2de14cb1e9360c7b0203da09e42bbe2ec251037086650fafc"
+  },
+  {
+   "id": "def_landscape_metric_composition_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:126–129,176–185,221–229,741"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.metric_composition",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/MetricComposition.lean",
+   "export": "KPZDirectedLandscape.metric_composition",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.metric_composition",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "2fce47e8288645378de16215a0c36a56b5d9b13f347b886978e92b1af36e8435",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/Field.lean",
+     "sha256": "bc456cebd9a05badaa9173ed4d0e635e2e3f7b471ca8d69c6ed3db96c70195c9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FieldAt.lean",
+     "sha256": "fd0e1096db286edd050a700f4eea117053dd9981a1b91d8928911c07a32c1939"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FieldLaw.lean",
+     "sha256": "42d8441e4b227a1f714bc9eb0caf6a8675ee80e9ca81cac0a54b86b8959fc8a7"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/R4up.lean",
+     "sha256": "8ab3689512f0ad356519a2a035de90cc64f9137e4b5671245b57f2d481921864"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "3039d90a8f7396f1b74dcd6e19f1dd533a9e88ab5b5d9a64ae581fb373ca61ca"
+  },
+  {
+   "id": "def_landscape_FiniteWedge_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.FiniteWedge",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/FiniteWedge.lean",
+   "export": "KPZDirectedLandscape.FiniteWedge",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.FiniteWedge",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "9feb3904a01cb6e1ae561aebcde5cf44fc66773f99c6e9d51179b2f963a11ebe",
+   "definition_closure": [],
+   "state": "SEALED",
+   "full_file_sha256": "e5ee9737f6c0d71195a4b92a0b4f89cc0fc6282c7471236ed428aa07b0dc505f"
+  },
+  {
+   "id": "def_landscape_gridIncrementVariance_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.gridIncrementVariance",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/GridIncrementVariance.lean",
+   "export": "KPZDirectedLandscape.gridIncrementVariance",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.gridIncrementVariance",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "0866c4738c63fc1b7874d5f951a256b4e63fd6d8f00a3ddb65dcc516f810b085",
+   "definition_closure": [],
+   "state": "SEALED",
+   "full_file_sha256": "7b80600ce313e1c106e0fe5cc07697eef77a4dcd83cf262ddcc040ed5b557dcd"
+  },
+  {
+   "id": "def_landscape_gridGaussian_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.gridGaussian",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/GridGaussian.lean",
+   "export": "KPZDirectedLandscape.gridGaussian",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.gridGaussian",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "1331a7e5d0d501df2d59079b211c5516be965068b0c30588aa585ec60e9ecc7b",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridIncrementVariance.lean",
+     "sha256": "7b80600ce313e1c106e0fe5cc07697eef77a4dcd83cf262ddcc040ed5b557dcd"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "18ce610ebd67069438ce33904e7a7cec4e8b1ed159969b0e34f39c5222ab7a80"
+  },
+  {
+   "id": "def_landscape_gridBrownian_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.gridBrownian",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/GridBrownian.lean",
+   "export": "KPZDirectedLandscape.gridBrownian",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.gridBrownian",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "f90defeac75a177caaf5d458ce9af266a2f509a17e8d5fb3d3b2d6b379b3cfb8",
+   "definition_closure": [],
+   "state": "SEALED",
+   "full_file_sha256": "f527ab980f77e4c90977a3e629663ffd79414a2b571e44e425ae43a8bc7c2cd6"
+  },
+  {
+   "id": "def_landscape_airyRay_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.airyRay",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/AiryRay.lean",
+   "export": "KPZDirectedLandscape.airyRay",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.airyRay",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "2b9552a11aad6943613b6e32d4afc6f4f731fa6c7d503581d35f073bbf247466",
+   "definition_closure": [],
+   "state": "SEALED",
+   "full_file_sha256": "912c5f73c8c093c315c0e3dbf045349d2b5240b28f5180f24cfc8b3695eddec2"
+  },
+  {
+   "id": "def_landscape_airyRayTangent_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.airyRayTangent",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/AiryRayTangent.lean",
+   "export": "KPZDirectedLandscape.airyRayTangent",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.airyRayTangent",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "9916c6f4f6d5807c9a58663ed87005a98a761c29a9064fcbb8ef1f56478b463f",
+   "definition_closure": [],
+   "state": "SEALED",
+   "full_file_sha256": "e8d823784ab7940d0dfb90ada140851752592ae45362f2a10253cb131c359110"
+  },
+  {
+   "id": "def_landscape_airyIntegrand_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.airyIntegrand",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/AiryIntegrand.lean",
+   "export": "KPZDirectedLandscape.airyIntegrand",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.airyIntegrand",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "775fa64b2dbca8b87d8b31a11b614cbd8c5838ea184810a985f1ae35c4e2d217",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryRay.lean",
+     "sha256": "912c5f73c8c093c315c0e3dbf045349d2b5240b28f5180f24cfc8b3695eddec2"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryRayTangent.lean",
+     "sha256": "e8d823784ab7940d0dfb90ada140851752592ae45362f2a10253cb131c359110"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "bd0a80bb6908128a2d223820845e1ba4b7651c8f835c984cccbdda97ebd85de9"
+  },
+  {
+   "id": "def_landscape_airyKernel_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.airyKernel",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/AiryKernel.lean",
+   "export": "KPZDirectedLandscape.airyKernel",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.airyKernel",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "12d83f1d5d355fd3b1dddd38d72c7de6a5ff8b5fa8dec571a6462ef751e82e72",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryIntegrand.lean",
+     "sha256": "bd0a80bb6908128a2d223820845e1ba4b7651c8f835c984cccbdda97ebd85de9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryRay.lean",
+     "sha256": "912c5f73c8c093c315c0e3dbf045349d2b5240b28f5180f24cfc8b3695eddec2"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryRayTangent.lean",
+     "sha256": "e8d823784ab7940d0dfb90ada140851752592ae45362f2a10253cb131c359110"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "a59bfc72932d7fd8d9fb9dc6e57416b7fba33d23111198d2ad95c5cc453993bb"
+  },
+  {
+   "id": "def_landscape_sideDistance_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.sideDistance",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/SideDistance.lean",
+   "export": "KPZDirectedLandscape.sideDistance",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.sideDistance",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "c47b151111922fb50eb017fc1581d64855e9bf1805846d2df8c237deaf1e22b8",
+   "definition_closure": [],
+   "state": "SEALED",
+   "full_file_sha256": "2aadb8b7c0ced1a80ab0a3c7fe035cb5e8b1c390ff6ea3fcc188a6745a1d6fe5"
+  },
+  {
+   "id": "def_landscape_hittingAiryIntegrand_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.hittingAiryIntegrand",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/HittingAiryIntegrand.lean",
+   "export": "KPZDirectedLandscape.hittingAiryIntegrand",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.hittingAiryIntegrand",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "556651aa67a12ef9b9a745924499a0794f36f3b1d53a07ae6e18817777d2ef83",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryIntegrand.lean",
+     "sha256": "bd0a80bb6908128a2d223820845e1ba4b7651c8f835c984cccbdda97ebd85de9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryKernel.lean",
+     "sha256": "a59bfc72932d7fd8d9fb9dc6e57416b7fba33d23111198d2ad95c5cc453993bb"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryRay.lean",
+     "sha256": "912c5f73c8c093c315c0e3dbf045349d2b5240b28f5180f24cfc8b3695eddec2"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryRayTangent.lean",
+     "sha256": "e8d823784ab7940d0dfb90ada140851752592ae45362f2a10253cb131c359110"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FiniteWedge.lean",
+     "sha256": "e5ee9737f6c0d71195a4b92a0b4f89cc0fc6282c7471236ed428aa07b0dc505f"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridBrownian.lean",
+     "sha256": "f527ab980f77e4c90977a3e629663ffd79414a2b571e44e425ae43a8bc7c2cd6"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/SideDistance.lean",
+     "sha256": "2aadb8b7c0ced1a80ab0a3c7fe035cb5e8b1c390ff6ea3fcc188a6745a1d6fe5"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "d0c33e672c399c323b6cb8dd546b8c715792963acbed54fd3fc0a199c2f0305a"
+  },
+  {
+   "id": "def_landscape_hittingAiryKernel_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.hittingAiryKernel",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/HittingAiryKernel.lean",
+   "export": "KPZDirectedLandscape.hittingAiryKernel",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.hittingAiryKernel",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "d11768145d8e17274d4cce03583c9d21f7840285f852b94a224c794ce59dc870",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryIntegrand.lean",
+     "sha256": "bd0a80bb6908128a2d223820845e1ba4b7651c8f835c984cccbdda97ebd85de9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryKernel.lean",
+     "sha256": "a59bfc72932d7fd8d9fb9dc6e57416b7fba33d23111198d2ad95c5cc453993bb"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryRay.lean",
+     "sha256": "912c5f73c8c093c315c0e3dbf045349d2b5240b28f5180f24cfc8b3695eddec2"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryRayTangent.lean",
+     "sha256": "e8d823784ab7940d0dfb90ada140851752592ae45362f2a10253cb131c359110"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FiniteWedge.lean",
+     "sha256": "e5ee9737f6c0d71195a4b92a0b4f89cc0fc6282c7471236ed428aa07b0dc505f"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridBrownian.lean",
+     "sha256": "f527ab980f77e4c90977a3e629663ffd79414a2b571e44e425ae43a8bc7c2cd6"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridGaussian.lean",
+     "sha256": "18ce610ebd67069438ce33904e7a7cec4e8b1ed159969b0e34f39c5222ab7a80"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridIncrementVariance.lean",
+     "sha256": "7b80600ce313e1c106e0fe5cc07697eef77a4dcd83cf262ddcc040ed5b557dcd"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/HittingAiryIntegrand.lean",
+     "sha256": "d0c33e672c399c323b6cb8dd546b8c715792963acbed54fd3fc0a199c2f0305a"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/SideDistance.lean",
+     "sha256": "2aadb8b7c0ced1a80ab0a3c7fe035cb5e8b1c390ff6ea3fcc188a6745a1d6fe5"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "448fdd5487405f963e777615c07c00dba56ca83b95be09d446a6e0d077f76249"
+  },
+  {
+   "id": "def_landscape_heatKernel_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.heatKernel",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/HeatKernel.lean",
+   "export": "KPZDirectedLandscape.heatKernel",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.heatKernel",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "fe37c092734316915685eef263490000b0abfa17f0503064419dddbf2a960adb",
+   "definition_closure": [],
+   "state": "SEALED",
+   "full_file_sha256": "213fdd70647d095c84e46569b4d85a92e31244b74fd8815bdd1fe03253acf132"
+  },
+  {
+   "id": "def_landscape_orderedHeat_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.orderedHeat",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/OrderedHeat.lean",
+   "export": "KPZDirectedLandscape.orderedHeat",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.orderedHeat",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "c52dec6334381387688dae1702f851deb790b3cd33244d0d582da3034e8954e8",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/HeatKernel.lean",
+     "sha256": "213fdd70647d095c84e46569b4d85a92e31244b74fd8815bdd1fe03253acf132"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "e43ad8ce620b6f31abe9a21e101541cca984dbaf48ec7633fe7a0a2552623dd9"
+  },
+  {
+   "id": "def_landscape_mqrHeightIntegrand_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.mqrHeightIntegrand",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/MqrHeightIntegrand.lean",
+   "export": "KPZDirectedLandscape.mqrHeightIntegrand",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.mqrHeightIntegrand",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "a009b4677b42a642563d95a885df4019d8baf35e040cfae4d9cf57a8a298b675",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryIntegrand.lean",
+     "sha256": "bd0a80bb6908128a2d223820845e1ba4b7651c8f835c984cccbdda97ebd85de9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryKernel.lean",
+     "sha256": "a59bfc72932d7fd8d9fb9dc6e57416b7fba33d23111198d2ad95c5cc453993bb"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryRay.lean",
+     "sha256": "912c5f73c8c093c315c0e3dbf045349d2b5240b28f5180f24cfc8b3695eddec2"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryRayTangent.lean",
+     "sha256": "e8d823784ab7940d0dfb90ada140851752592ae45362f2a10253cb131c359110"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FiniteWedge.lean",
+     "sha256": "e5ee9737f6c0d71195a4b92a0b4f89cc0fc6282c7471236ed428aa07b0dc505f"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridBrownian.lean",
+     "sha256": "f527ab980f77e4c90977a3e629663ffd79414a2b571e44e425ae43a8bc7c2cd6"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridGaussian.lean",
+     "sha256": "18ce610ebd67069438ce33904e7a7cec4e8b1ed159969b0e34f39c5222ab7a80"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridIncrementVariance.lean",
+     "sha256": "7b80600ce313e1c106e0fe5cc07697eef77a4dcd83cf262ddcc040ed5b557dcd"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/HittingAiryIntegrand.lean",
+     "sha256": "d0c33e672c399c323b6cb8dd546b8c715792963acbed54fd3fc0a199c2f0305a"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/HittingAiryKernel.lean",
+     "sha256": "448fdd5487405f963e777615c07c00dba56ca83b95be09d446a6e0d077f76249"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/SideDistance.lean",
+     "sha256": "2aadb8b7c0ced1a80ab0a3c7fe035cb5e8b1c390ff6ea3fcc188a6745a1d6fe5"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "fd259ebff61f80963240fb4d3d64e73760ebb5f6581922bddc3aef00e7f1dc9f"
+  },
+  {
+   "id": "def_landscape_mqrExtendedKernel_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.mqrExtendedKernel",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/MqrExtendedKernel.lean",
+   "export": "KPZDirectedLandscape.mqrExtendedKernel",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.mqrExtendedKernel",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "8dfc6d50665e76a2769933a596dadfde1f8c0783877c5ebf905bd8c8a5f7999a",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryIntegrand.lean",
+     "sha256": "bd0a80bb6908128a2d223820845e1ba4b7651c8f835c984cccbdda97ebd85de9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryKernel.lean",
+     "sha256": "a59bfc72932d7fd8d9fb9dc6e57416b7fba33d23111198d2ad95c5cc453993bb"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryRay.lean",
+     "sha256": "912c5f73c8c093c315c0e3dbf045349d2b5240b28f5180f24cfc8b3695eddec2"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryRayTangent.lean",
+     "sha256": "e8d823784ab7940d0dfb90ada140851752592ae45362f2a10253cb131c359110"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FiniteWedge.lean",
+     "sha256": "e5ee9737f6c0d71195a4b92a0b4f89cc0fc6282c7471236ed428aa07b0dc505f"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridBrownian.lean",
+     "sha256": "f527ab980f77e4c90977a3e629663ffd79414a2b571e44e425ae43a8bc7c2cd6"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridGaussian.lean",
+     "sha256": "18ce610ebd67069438ce33904e7a7cec4e8b1ed159969b0e34f39c5222ab7a80"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridIncrementVariance.lean",
+     "sha256": "7b80600ce313e1c106e0fe5cc07697eef77a4dcd83cf262ddcc040ed5b557dcd"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/HeatKernel.lean",
+     "sha256": "213fdd70647d095c84e46569b4d85a92e31244b74fd8815bdd1fe03253acf132"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/HittingAiryIntegrand.lean",
+     "sha256": "d0c33e672c399c323b6cb8dd546b8c715792963acbed54fd3fc0a199c2f0305a"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/HittingAiryKernel.lean",
+     "sha256": "448fdd5487405f963e777615c07c00dba56ca83b95be09d446a6e0d077f76249"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/MqrHeightIntegrand.lean",
+     "sha256": "fd259ebff61f80963240fb4d3d64e73760ebb5f6581922bddc3aef00e7f1dc9f"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/OrderedHeat.lean",
+     "sha256": "e43ad8ce620b6f31abe9a21e101541cca984dbaf48ec7633fe7a0a2552623dd9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/SideDistance.lean",
+     "sha256": "2aadb8b7c0ced1a80ab0a3c7fe035cb5e8b1c390ff6ea3fcc188a6745a1d6fe5"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "c7eeac01bc33ddaad467cda2cdc56ef8596617de512b19accb9364ba34fb05b6"
+  },
+  {
+   "id": "def_landscape_fredholmMeasure_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.fredholmMeasure",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/FredholmMeasure.lean",
+   "export": "KPZDirectedLandscape.fredholmMeasure",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.fredholmMeasure",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "8d6b9bcdbd34d39b63494dd6ee8cc8ebe0828d8c618aebd4861ea48f2e9d7bb8",
+   "definition_closure": [],
+   "state": "SEALED",
+   "full_file_sha256": "231ffe0bfdb69f12a57d4240afde1f353dd3014fd496e60a0fe182ce51411c4a"
+  },
+  {
+   "id": "def_landscape_fredholmMinorMeasure_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.fredholmMinorMeasure",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/FredholmMinorMeasure.lean",
+   "export": "KPZDirectedLandscape.fredholmMinorMeasure",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.fredholmMinorMeasure",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "82a89dafa6af37ce73a8dec49f03d3f949075e1920bdab3ac9db85a4660bc320",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FredholmMeasure.lean",
+     "sha256": "231ffe0bfdb69f12a57d4240afde1f353dd3014fd496e60a0fe182ce51411c4a"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "55eec2096b115268583eea82541075f54d4c1b0f6c7b5e6765d4ea1adf6f9ac7"
+  },
+  {
+   "id": "def_landscape_fredholmMinor_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.fredholmMinor",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/FredholmMinor.lean",
+   "export": "KPZDirectedLandscape.fredholmMinor",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.fredholmMinor",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "d2108efe8ed542b7542ef71b65415f08e032348c50ed85785ff4a67320b82028",
+   "definition_closure": [],
+   "state": "SEALED",
+   "full_file_sha256": "6a74e0a3554e1e5b7f8f9937de3a09ff9b77d7f086ccaa024db6a35e23e34b75"
+  },
+  {
+   "id": "def_landscape_fredholmTerm_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.fredholmTerm",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/FredholmTerm.lean",
+   "export": "KPZDirectedLandscape.fredholmTerm",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.fredholmTerm",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "505c256db7045eb3c99873088c504b888bd44684161eb127b6ffb6b63ce2f832",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FredholmMeasure.lean",
+     "sha256": "231ffe0bfdb69f12a57d4240afde1f353dd3014fd496e60a0fe182ce51411c4a"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FredholmMinor.lean",
+     "sha256": "6a74e0a3554e1e5b7f8f9937de3a09ff9b77d7f086ccaa024db6a35e23e34b75"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FredholmMinorMeasure.lean",
+     "sha256": "55eec2096b115268583eea82541075f54d4c1b0f6c7b5e6765d4ea1adf6f9ac7"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "9e3a5f8da46393d5c985a1209d99ba5b3da8eb2985350940d2bcfc16a662ba78"
+  },
+  {
+   "id": "def_landscape_mqrCdf_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.mqrCdf",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/MqrCdf.lean",
+   "export": "KPZDirectedLandscape.mqrCdf",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.mqrCdf",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "b9f89b9996176b39def389cd7817f3fe8111256bc4c398ebd262c00ab2dd4fab",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryIntegrand.lean",
+     "sha256": "bd0a80bb6908128a2d223820845e1ba4b7651c8f835c984cccbdda97ebd85de9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryKernel.lean",
+     "sha256": "a59bfc72932d7fd8d9fb9dc6e57416b7fba33d23111198d2ad95c5cc453993bb"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryRay.lean",
+     "sha256": "912c5f73c8c093c315c0e3dbf045349d2b5240b28f5180f24cfc8b3695eddec2"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/AiryRayTangent.lean",
+     "sha256": "e8d823784ab7940d0dfb90ada140851752592ae45362f2a10253cb131c359110"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FiniteWedge.lean",
+     "sha256": "e5ee9737f6c0d71195a4b92a0b4f89cc0fc6282c7471236ed428aa07b0dc505f"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FredholmMeasure.lean",
+     "sha256": "231ffe0bfdb69f12a57d4240afde1f353dd3014fd496e60a0fe182ce51411c4a"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FredholmMinor.lean",
+     "sha256": "6a74e0a3554e1e5b7f8f9937de3a09ff9b77d7f086ccaa024db6a35e23e34b75"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FredholmMinorMeasure.lean",
+     "sha256": "55eec2096b115268583eea82541075f54d4c1b0f6c7b5e6765d4ea1adf6f9ac7"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridBrownian.lean",
+     "sha256": "f527ab980f77e4c90977a3e629663ffd79414a2b571e44e425ae43a8bc7c2cd6"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridGaussian.lean",
+     "sha256": "18ce610ebd67069438ce33904e7a7cec4e8b1ed159969b0e34f39c5222ab7a80"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridIncrementVariance.lean",
+     "sha256": "7b80600ce313e1c106e0fe5cc07697eef77a4dcd83cf262ddcc040ed5b557dcd"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/HeatKernel.lean",
+     "sha256": "213fdd70647d095c84e46569b4d85a92e31244b74fd8815bdd1fe03253acf132"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/HittingAiryIntegrand.lean",
+     "sha256": "d0c33e672c399c323b6cb8dd546b8c715792963acbed54fd3fc0a199c2f0305a"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/HittingAiryKernel.lean",
+     "sha256": "448fdd5487405f963e777615c07c00dba56ca83b95be09d446a6e0d077f76249"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/MqrExtendedKernel.lean",
+     "sha256": "c7eeac01bc33ddaad467cda2cdc56ef8596617de512b19accb9364ba34fb05b6"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/MqrHeightIntegrand.lean",
+     "sha256": "fd259ebff61f80963240fb4d3d64e73760ebb5f6581922bddc3aef00e7f1dc9f"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/OrderedHeat.lean",
+     "sha256": "e43ad8ce620b6f31abe9a21e101541cca984dbaf48ec7633fe7a0a2552623dd9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/SideDistance.lean",
+     "sha256": "2aadb8b7c0ced1a80ab0a3c7fe035cb5e8b1c390ff6ea3fcc188a6745a1d6fe5"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "066d49a9db2d4c6a9b2aac28293e68d5d4fe4c2975c51a71652e5aa0920ff03c"
+  },
+  {
+   "id": "def_landscape_wedgeRadius_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.wedgeRadius",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/WedgeRadius.lean",
+   "export": "KPZDirectedLandscape.wedgeRadius",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.wedgeRadius",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "77077182bc4ec4b1f46fcb309f17d94141002a82df7d0def98279c2e614ea290",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FiniteWedge.lean",
+     "sha256": "e5ee9737f6c0d71195a4b92a0b4f89cc0fc6282c7471236ed428aa07b0dc505f"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "ec6dd24c3c27ba2d427fdf7dd6b2d705f01e639643ebcb9650d9ab092d8fa88d"
+  },
+  {
+   "id": "def_landscape_wedgeGrid_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.wedgeGrid",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/WedgeGrid.lean",
+   "export": "KPZDirectedLandscape.wedgeGrid",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.wedgeGrid",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "cccd8ce5e0116755b36b702b78a73e8f2d7194d9ab348cead6ceca3633578ef8",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FiniteWedge.lean",
+     "sha256": "e5ee9737f6c0d71195a4b92a0b4f89cc0fc6282c7471236ed428aa07b0dc505f"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/WedgeRadius.lean",
+     "sha256": "ec6dd24c3c27ba2d427fdf7dd6b2d705f01e639643ebcb9650d9ab092d8fa88d"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "da8a632ccabbd85499be7c9cd09bc81a1a3418b044f21307a2b5e0d5083be6f9"
+  },
+  {
+   "id": "def_landscape_RightHalfPlane_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.RightHalfPlane",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/RightHalfPlane.lean",
+   "export": "KPZDirectedLandscape.RightHalfPlane",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.RightHalfPlane",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "f2b8a660be6d8c04f8808125248982a4aa27f91576bb640c05fb764f27ef10cb",
+   "definition_closure": [],
+   "state": "SEALED",
+   "full_file_sha256": "a85588ac5660a9c64e854085ce7dcd304c47802544dfdd205ded6f65a81d2cbf"
+  },
+  {
+   "id": "def_landscape_wedgeTransformIntegrand_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.wedgeTransformIntegrand",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/WedgeTransformIntegrand.lean",
+   "export": "KPZDirectedLandscape.wedgeTransformIntegrand",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.wedgeTransformIntegrand",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "57e174061a16118b719c84203705e280cc89452788c0e3ccebefa38d5151f0b8",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FiniteWedge.lean",
+     "sha256": "e5ee9737f6c0d71195a4b92a0b4f89cc0fc6282c7471236ed428aa07b0dc505f"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridBrownian.lean",
+     "sha256": "f527ab980f77e4c90977a3e629663ffd79414a2b571e44e425ae43a8bc7c2cd6"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/RightHalfPlane.lean",
+     "sha256": "a85588ac5660a9c64e854085ce7dcd304c47802544dfdd205ded6f65a81d2cbf"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/WedgeGrid.lean",
+     "sha256": "da8a632ccabbd85499be7c9cd09bc81a1a3418b044f21307a2b5e0d5083be6f9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/WedgeRadius.lean",
+     "sha256": "ec6dd24c3c27ba2d427fdf7dd6b2d705f01e639643ebcb9650d9ab092d8fa88d"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "7fb10824c79e621a291eda399dd74e0696e4aaa98225f37d82df421ce88220e9"
+  },
+  {
+   "id": "def_landscape_wedgeTransform_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.wedgeTransform",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/WedgeTransform.lean",
+   "export": "KPZDirectedLandscape.wedgeTransform",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.wedgeTransform",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "8667095113a64a1a9683b207ee2ea041ac24ba6355d972f55b4b149b4a0da716",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FiniteWedge.lean",
+     "sha256": "e5ee9737f6c0d71195a4b92a0b4f89cc0fc6282c7471236ed428aa07b0dc505f"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridBrownian.lean",
+     "sha256": "f527ab980f77e4c90977a3e629663ffd79414a2b571e44e425ae43a8bc7c2cd6"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridGaussian.lean",
+     "sha256": "18ce610ebd67069438ce33904e7a7cec4e8b1ed159969b0e34f39c5222ab7a80"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridIncrementVariance.lean",
+     "sha256": "7b80600ce313e1c106e0fe5cc07697eef77a4dcd83cf262ddcc040ed5b557dcd"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/RightHalfPlane.lean",
+     "sha256": "a85588ac5660a9c64e854085ce7dcd304c47802544dfdd205ded6f65a81d2cbf"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/WedgeGrid.lean",
+     "sha256": "da8a632ccabbd85499be7c9cd09bc81a1a3418b044f21307a2b5e0d5083be6f9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/WedgeRadius.lean",
+     "sha256": "ec6dd24c3c27ba2d427fdf7dd6b2d705f01e639643ebcb9650d9ab092d8fa88d"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/WedgeTransformIntegrand.lean",
+     "sha256": "7fb10824c79e621a291eda399dd74e0696e4aaa98225f37d82df421ce88220e9"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "3153950e8ef4853bcaea8817164e8f3bd25057116c75c19a3a7a2bea00e99805"
+  },
+  {
+   "id": "def_landscape_scatterContour_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.scatterContour",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/ScatterContour.lean",
+   "export": "KPZDirectedLandscape.scatterContour",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.scatterContour",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "b132315a8bb8c0d556a58ea96b89296b2b641bf12043bb3bd7cf4a6d2d72e050",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/RightHalfPlane.lean",
+     "sha256": "a85588ac5660a9c64e854085ce7dcd304c47802544dfdd205ded6f65a81d2cbf"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "95ed6e1939488c36c75672e70a19c1a78811b03b93a4efbfdf2ba963a06ffbb9"
+  },
+  {
+   "id": "def_landscape_scatterTangent_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.scatterTangent",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/ScatterTangent.lean",
+   "export": "KPZDirectedLandscape.scatterTangent",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.scatterTangent",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "7591b43ee3071cf3d6735534a28d763456b2d26fa13dce4b71780b27fde114f0",
+   "definition_closure": [],
+   "state": "SEALED",
+   "full_file_sha256": "c8d290ad34dba88201d3b14d87c350b204a4eb4e7cc222f86f2e1976dddaeef3"
+  },
+  {
+   "id": "def_landscape_wedgeScatterIntegrand_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.wedgeScatterIntegrand",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/WedgeScatterIntegrand.lean",
+   "export": "KPZDirectedLandscape.wedgeScatterIntegrand",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.wedgeScatterIntegrand",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "062cdf718c60d772e80632debb3b96294a77661b9918b262f63dcd5dafdf67ba",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FiniteWedge.lean",
+     "sha256": "e5ee9737f6c0d71195a4b92a0b4f89cc0fc6282c7471236ed428aa07b0dc505f"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridBrownian.lean",
+     "sha256": "f527ab980f77e4c90977a3e629663ffd79414a2b571e44e425ae43a8bc7c2cd6"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridGaussian.lean",
+     "sha256": "18ce610ebd67069438ce33904e7a7cec4e8b1ed159969b0e34f39c5222ab7a80"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridIncrementVariance.lean",
+     "sha256": "7b80600ce313e1c106e0fe5cc07697eef77a4dcd83cf262ddcc040ed5b557dcd"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/RightHalfPlane.lean",
+     "sha256": "a85588ac5660a9c64e854085ce7dcd304c47802544dfdd205ded6f65a81d2cbf"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/ScatterContour.lean",
+     "sha256": "95ed6e1939488c36c75672e70a19c1a78811b03b93a4efbfdf2ba963a06ffbb9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/ScatterTangent.lean",
+     "sha256": "c8d290ad34dba88201d3b14d87c350b204a4eb4e7cc222f86f2e1976dddaeef3"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/WedgeGrid.lean",
+     "sha256": "da8a632ccabbd85499be7c9cd09bc81a1a3418b044f21307a2b5e0d5083be6f9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/WedgeRadius.lean",
+     "sha256": "ec6dd24c3c27ba2d427fdf7dd6b2d705f01e639643ebcb9650d9ab092d8fa88d"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/WedgeTransform.lean",
+     "sha256": "3153950e8ef4853bcaea8817164e8f3bd25057116c75c19a3a7a2bea00e99805"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/WedgeTransformIntegrand.lean",
+     "sha256": "7fb10824c79e621a291eda399dd74e0696e4aaa98225f37d82df421ce88220e9"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "0e7b73195a9287d14c3fc5600784fc6cfc65c513ead89bf582096a7a3229e84c"
+  },
+  {
+   "id": "def_landscape_wedgeScatterKernel_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-14",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K2",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "landscape.tex:214,412–415,626–640,668–705"
+   },
+   "contract": {
+    "id": "fpp.landscape.def.wedgeScatterKernel",
+    "version": "1"
+   },
+   "path": "KPZDirectedLandscape/Frozen/Defs/WedgeScatterKernel.lean",
+   "export": "KPZDirectedLandscape.wedgeScatterKernel",
+   "split_policy": {
+    "source_group": "fpp.landscape.def.wedgeScatterKernel",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K2"
+   },
+   "abi_sha256": "4bd9c6a503577e45597e151d0870ed08c5fa6c989949ba24afeadd64be28fd75",
+   "definition_closure": [
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/FiniteWedge.lean",
+     "sha256": "e5ee9737f6c0d71195a4b92a0b4f89cc0fc6282c7471236ed428aa07b0dc505f"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridBrownian.lean",
+     "sha256": "f527ab980f77e4c90977a3e629663ffd79414a2b571e44e425ae43a8bc7c2cd6"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridGaussian.lean",
+     "sha256": "18ce610ebd67069438ce33904e7a7cec4e8b1ed159969b0e34f39c5222ab7a80"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/GridIncrementVariance.lean",
+     "sha256": "7b80600ce313e1c106e0fe5cc07697eef77a4dcd83cf262ddcc040ed5b557dcd"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/HeatKernel.lean",
+     "sha256": "213fdd70647d095c84e46569b4d85a92e31244b74fd8815bdd1fe03253acf132"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/OrderedHeat.lean",
+     "sha256": "e43ad8ce620b6f31abe9a21e101541cca984dbaf48ec7633fe7a0a2552623dd9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/RightHalfPlane.lean",
+     "sha256": "a85588ac5660a9c64e854085ce7dcd304c47802544dfdd205ded6f65a81d2cbf"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/ScatterContour.lean",
+     "sha256": "95ed6e1939488c36c75672e70a19c1a78811b03b93a4efbfdf2ba963a06ffbb9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/ScatterTangent.lean",
+     "sha256": "c8d290ad34dba88201d3b14d87c350b204a4eb4e7cc222f86f2e1976dddaeef3"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/WedgeGrid.lean",
+     "sha256": "da8a632ccabbd85499be7c9cd09bc81a1a3418b044f21307a2b5e0d5083be6f9"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/WedgeRadius.lean",
+     "sha256": "ec6dd24c3c27ba2d427fdf7dd6b2d705f01e639643ebcb9650d9ab092d8fa88d"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/WedgeScatterIntegrand.lean",
+     "sha256": "0e7b73195a9287d14c3fc5600784fc6cfc65c513ead89bf582096a7a3229e84c"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/WedgeTransform.lean",
+     "sha256": "3153950e8ef4853bcaea8817164e8f3bd25057116c75c19a3a7a2bea00e99805"
+    },
+    {
+     "path": "KPZDirectedLandscape/Frozen/Defs/WedgeTransformIntegrand.lean",
+     "sha256": "7fb10824c79e621a291eda399dd74e0696e4aaa98225f37d82df421ce88220e9"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "720f37d4681918de2a7fb56961b9c3b1feeb11bd79943a02bb63ee4942cc4946"
+  }
+ ]
 }

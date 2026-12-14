@@ -1,0 +1,22 @@
+module
+
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+public import Mathlib.Probability.Independence.Basic
+public import Mathlib.Topology.Instances.Real.Lemmas
+
+/-! Landscape campaign frozen definition (D-K2). -/
+
+@[expose] public section
+
+open MeasureTheory ProbabilityTheory Set
+open scoped Topology
+
+namespace KPZDirectedLandscape
+
+/-- Space-time pairs with strictly increasing times (landscape.tex lines 126–129). -/
+abbrev R4up := {z : ℝ × ℝ × ℝ × ℝ // z.2.1 < z.2.2.2}
+
+end KPZDirectedLandscape
+
+end
