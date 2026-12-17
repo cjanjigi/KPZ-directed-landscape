@@ -1,0 +1,24 @@
+module
+
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+public import Mathlib.Probability.BrownianMotion.Basic
+
+@[expose] public section
+
+open MeasureTheory ProbabilityTheory
+open scoped NNReal
+
+namespace PathLaws
+
+noncomputable def brownianBridgePath :
+    ∀ {s t : ℝ}, s < t → ℝ → ℝ → C(ℝ≥0, ℝ) → C(↥(Set.Icc s t), ℝ) :=
+  fun {s t} h y x w =>
+    let duration : ℝ≥0 := ⟨t - s, sub_nonneg.mpr h.le⟩
+    let elapsed : C(↥(Set.Icc s t), ℝ≥0) :=
+      ⟨fun u => ⟨u.1 - s, sub_nonneg.mpr u.2.1⟩,
+        (continuous_subtype_val.sub continuous_const).subtype_mk _⟩
+    ⟨fun u => w (elapsed u) - (u.1 - s) / (t - s) * w duration +
+        y + (u.1 - s) / (t - s) * (x - y), by fun_prop⟩
+
+end PathLaws

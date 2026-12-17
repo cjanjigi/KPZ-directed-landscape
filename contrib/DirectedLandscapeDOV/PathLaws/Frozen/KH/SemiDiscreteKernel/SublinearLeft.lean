@@ -1,0 +1,19 @@
+module
+
+public import PathLaws.Frozen.KH.SemiDiscreteKernel.Environment
+public import PathLaws.Frozen.KH.SemiDiscreteKernel.LevelInterval
+public import Mathlib.Topology.Instances.Real.Lemmas
+
+@[expose] public section
+
+open Set Filter Topology
+
+namespace PathLaws.Polymer.SemiDiscrete
+
+def sublinear_left (B : Environment) (mn : LevelInterval) : Prop :=
+  ∀ j : ℤ, mn.1.1 ≤ j → j ≤ mn.1.2 →
+    Tendsto (fun x : ℝ => B j x / x) atBot (𝓝 0)
+
+end PathLaws.Polymer.SemiDiscrete
+
+end

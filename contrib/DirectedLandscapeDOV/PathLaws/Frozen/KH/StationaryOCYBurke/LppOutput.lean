@@ -1,0 +1,31 @@
+module
+
+public import Mathlib.Analysis.Calculus.ContDiff.Basic
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.Probability.Distributions.Gamma
+public import Mathlib.Probability.Distributions.Gaussian.Real
+public import Mathlib.Probability.HasLaw
+public import Mathlib.Topology.Instances.ENNReal.Lemmas
+public import PathLaws.Frozen.KH.StationaryOCYBurke.DownRightPath
+public import PathLaws.Frozen.KH.StationaryOCYBurke.HorizontalAlong
+public import PathLaws.Frozen.KH.StationaryOCYBurke.L
+public import PathLaws.Frozen.KH.StationaryOCYBurke.LastPassageModel
+public import PathLaws.Frozen.KH.StationaryOCYBurke.LppVertical
+public import PathLaws.Frozen.KH.StationaryOCYBurke.OutputSpace
+
+@[expose] public section
+
+open MeasureTheory ProbabilityTheory Set
+open scoped NNReal ENNReal
+
+namespace PathLaws.StationaryOCY
+
+noncomputable def lppOutput {n : ℕ+} (x : DownRightPath n) :
+    (j : Fin (n.val + 1) ⊕ Fin n.val) → LastPassageModel n.val → OutputSpace x j
+  | Sum.inl k => fun M => horizontalAlong (fun k u => L M u k) x k
+  | Sum.inr i => fun M => lppVertical M (x.val i) i
+
+end PathLaws.StationaryOCY
+
+end

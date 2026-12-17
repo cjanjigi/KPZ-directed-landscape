@@ -30,6 +30,12 @@ progress, and the definitions in `Defs` are to be frozen.
 The toolchain is `leanprover/lean4:v4.35.0-rc2` and Mathlib is pinned in `lean/lakefile.lean`. From `lean/`:
 `lake exe cache get` and then `lake build KPZDirectedLandscape`.
 
+## Dauvergne–Ortmann–Virág formalization
+
+The standalone [DirectedLandscapeDOV package](contrib/DirectedLandscapeDOV/README.md) formalizes
+Airy sheet existence, uniqueness and coupling, Airy sheet metric composition, and directed landscape
+existence and uniqueness. Build it from `contrib/DirectedLandscapeDOV/`.
+
 ## How the code was written
 
 The Lean code was written by AI agents (OpenAI Codex GPT-6.2 Sol as prover, Anthropic Claude Opus as orchestrator and

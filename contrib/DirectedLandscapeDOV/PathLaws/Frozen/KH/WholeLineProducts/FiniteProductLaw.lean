@@ -1,0 +1,24 @@
+module
+
+public import Mathlib.Topology.ContinuousMap.Compact
+public import Mathlib.Topology.Instances.Real.Lemmas
+public import Mathlib.MeasureTheory.Measure.Prokhorov
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.Topology.Metrizable.ContinuousMap
+public import Mathlib.Topology.ContinuousMap.SecondCountableSpace
+
+@[expose] public section
+
+open MeasureTheory Set
+open scoped Topology
+
+namespace PathLaws.WholeLine
+
+noncomputable def finiteProductLaw {ι : Type*} [Fintype ι]
+    (P : ι → ProbabilityMeasure C(ℝ, ℝ)) : ProbabilityMeasure (ι → C(ℝ, ℝ)) :=
+  ⟨Measure.pi (fun i => (P i : Measure C(ℝ, ℝ))), inferInstance⟩
+
+end PathLaws.WholeLine
+
+end

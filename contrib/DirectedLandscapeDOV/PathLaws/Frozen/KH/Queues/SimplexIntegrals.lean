@@ -1,0 +1,26 @@
+module
+
+public import PathLaws.Frozen.KH.Queues.PositiveTemperature
+public import PathLaws.Frozen.KH.Queues.PinnedPath
+public import PathLaws.Frozen.KH.Queues.OrderedSimplex
+public import PathLaws.Frozen.KH.Queues.SimplexWeight
+public import PathLaws.Frozen.KH.Queues.PinnedPathCoeFun
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+
+@[expose] public section
+
+open MeasureTheory
+
+namespace PathLaws.Queues
+
+def simplex_integrals (β : PositiveTemperature) {n : ℕ}
+    (Y : Fin (n + 1) → PinnedPath) : Prop :=
+  Measurable (simplexWeight β Y) ∧ ∀ y : ℝ,
+    MeasurableSet (orderedSimplex n y) ∧
+      IntegrableOn (simplexWeight β Y) (orderedSimplex n y) ∧
+      0 < ∫ x in orderedSimplex n y, simplexWeight β Y x
+
+end PathLaws.Queues
+
+end

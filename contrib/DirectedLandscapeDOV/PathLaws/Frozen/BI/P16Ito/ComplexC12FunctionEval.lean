@@ -1,0 +1,19 @@
+module
+
+public import PathLaws.Frozen.BI.P16Ito.ComplexC12Function
+public import Mathlib.Basic.Complex.Basic
+
+@[expose] public section
+
+namespace PathLaws
+
+open Set
+open scoped NNReal
+
+noncomputable def ComplexC12Function.eval {ι : Type*} [Fintype ι] {T : ℝ≥0}
+    (F : ComplexC12Function ι T) (u : Set.Iic T) (x : EuclideanSpace ℝ ι) : ℂ :=
+  (F.re.toFun (u.1 : ℝ) x : ℂ) + Complex.I * (F.im.toFun (u.1 : ℝ) x : ℂ)
+
+end PathLaws
+
+end
